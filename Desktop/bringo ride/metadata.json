@@ -1,0 +1,6 @@
+{
+  "name": "Bringo Ride",
+  "description": "The unified ride-hailing platform featuring live simulated rider and driver apps, dynamic trip matching, real-time dispatcher controls, and a comprehensive admin management dashboard.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "BRINGO FRESH",
+  "description": "A premium food ordering platform connecting foodies with top local chefs, featuring AI-powered dish recommendations and fresh ingredient tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
